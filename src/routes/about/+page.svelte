@@ -1,271 +1,270 @@
 <script lang="ts">
-  const things = [
-    { year: 'now', body: 'high school · building this site · reading too many docs' },
-    { year: '2024', body: 'picked up svelte, spent a weekend on tailwind v4' },
-    { year: '2023', body: 'python and small scripts · first time deploying anything' },
-    { year: 'before', body: 'html + messing around with friends\' minecraft servers' }
-  ];
+  import PageHead from '$lib/components/PageHead.svelte';
+  import { chapter } from '$lib/chapters';
+  import { mark } from '$lib/data/works';
+  import { site } from '$lib/site';
 
-  const stack = {
-    comfortable: ['typescript', 'svelte', 'tailwind', 'python', 'git', 'bash'],
-    learning: ['rust', 'aws (the bill-generating parts)', 'systems things', 'vim-fu'],
-    liking: ['fraunces', 'dark-mode everything', 'small static sites', 'markdown']
-  };
+  const tools = [
+    { name: 'Toon Boom Harmony', use: 'frame-by-frame and rigged animation' },
+    { name: 'After Effects', use: 'motion graphics' },
+    { name: 'Photoshop', use: 'drawing, painting and frame animation' },
+    { name: 'Illustrator', use: 'logos and vector work' },
+    { name: 'Blender', use: '3D modeling' }
+  ];
 </script>
 
 <svelte:head>
-  <title>about · ori</title>
+  <title>About · {site.name}</title>
+  <meta name="description" content="About {site.name}, a student animator and designer." />
 </svelte:head>
 
 <article class="about">
-  <header class="head">
-    <div class="chapter-mark">
-      <span class="num">IV.</span>
-      <span>about</span>
+  <PageHead numeral={chapter.about} label="about" />
+
+  <header class="row hero">
+    <div class="mark">
+      <img
+        src={mark.src}
+        alt="{site.name}'s personal logo: a black axolotl and a white axolotl circling each other"
+        width={mark.width}
+        height={mark.height}
+      />
     </div>
-    <h1 class="title">
-      <em>a slightly longer</em><br />introduction
-    </h1>
+    <p class="hello">Hi, I'm {site.name}, {site.nickname} for short.</p>
   </header>
 
-  <section class="body prose-grimoire">
-    <p class="lead">
-      <span class="dropcap">H</span>i. I'm <strong>Ori</strong> — a high-schooler who writes code
-      mostly between midnight and whenever the sun comes up. There is no fancy title to put here
-      yet. That's fine.
-    </p>
-
-    <p>
-      I keep this site as a kind of workshop: a place to put things I've made, words I've thought
-      through long enough to write down, and a way for anyone curious to find me. It's built with
-      <a href="https://svelte.dev" class="ink-link" target="_blank" rel="noopener">SvelteKit</a>
-      and
-      <a href="https://tailwindcss.com" class="ink-link" target="_blank" rel="noopener">Tailwind</a>,
-      prerendered to static files, and quietly served from S3.
-    </p>
-
-    <p>
-      I'm into software that feels handmade — the kind where you can tell someone cared. Tools
-      that respect your attention. Small programs that do one thing well. A nice serif in the
-      right place. I'm not particularly experienced yet; I'm mostly just curious and stubborn.
-    </p>
-
-    <p>
-      If any of that lands for you,
-      <a href="/contact/" class="ink-link">send me an owl</a>.
-    </p>
+  <section class="row" aria-labelledby="about-me">
+    <h2 id="about-me">About me</h2>
+    <div class="prose">
+      <p>
+        I'm studying Computer &amp; Digital Animation, and everything on this site comes from the
+        <span class="nobr">2026–27</span> school year. In the first trimester I worked in five
+        programs: Photoshop, Illustrator, Blender, After Effects and Toon Boom Harmony.
+      </p>
+      <p>
+        This class is what made me want to study Creative Technologies at Virginia Tech and get
+        into game development. I've finished applying and I'm waiting on decisions.
+      </p>
+      <p>
+        I was born in Russia and I'm based in Virginia now. When I'm not making something, I
+        like watching anime.
+      </p>
+    </div>
   </section>
 
-  <aside class="sidebars">
-    <div class="panel">
-      <div class="panel-head">
-        <span class="num">◇</span>
-        <span class="label">stack</span>
-      </div>
-      <div class="rows">
-        <div class="row">
-          <span class="row-label">comfortable</span>
-          <ul>
-            {#each stack.comfortable as s (s)}<li>{s}</li>{/each}
-          </ul>
-        </div>
-        <div class="row">
-          <span class="row-label">learning</span>
-          <ul>
-            {#each stack.learning as s (s)}<li>{s}</li>{/each}
-          </ul>
-        </div>
-        <div class="row">
-          <span class="row-label">liking</span>
-          <ul>
-            {#each stack.liking as s (s)}<li>{s}</li>{/each}
-          </ul>
-        </div>
-      </div>
+  <section class="row" aria-labelledby="philosophy">
+    <h2 id="philosophy">My philosophy about creating art</h2>
+    <div class="prose">
+      <p>
+        My philosophy on creating art is that nothing is ever really finished. You can't always
+        make something exactly how you pictured it, and that's fine. Closing that gap a little
+        more each time is the whole point of learning.
+      </p>
+      <p>
+        The other half is that comparison is the thief of joy. Someone's work will always look
+        better than mine, so I try to measure a piece against the last thing I made instead of
+        against everyone else's.
+      </p>
     </div>
+  </section>
 
-    <div class="panel">
-      <div class="panel-head">
-        <span class="num">◇</span>
-        <span class="label">roughly</span>
-      </div>
-      <ol class="timeline">
-        {#each things as t (t.year)}
-          <li>
-            <span class="t-year">{t.year}</span>
-            <span class="t-body">{t.body}</span>
-          </li>
-        {/each}
-      </ol>
+  <section class="row" aria-labelledby="why">
+    <h2 id="why">Why I create art</h2>
+    <div class="prose">
+      <p>
+        My main reason for creating art is that I like creating for an audience, whether that's
+        myself or other people.
+      </p>
+      <p>
+        When the audience is me, I get to make exactly the thing I want to see. When it's someone
+        else, I get to find out whether it lands the way I meant it to. I like both.
+      </p>
     </div>
-  </aside>
+  </section>
+
+  <section class="row" aria-labelledby="tools">
+    <h2 id="tools">Tools</h2>
+    <dl class="tools">
+      {#each tools as tool (tool.name)}
+        <div>
+          <dt>{tool.name}</dt>
+          <dd>{tool.use}</dd>
+        </div>
+      {/each}
+    </dl>
+  </section>
+
+  <section class="row" aria-labelledby="email">
+    <h2 id="email">Email</h2>
+    <p class="reach">
+      <a href="mailto:{site.email}">{site.email}</a>
+    </p>
+  </section>
 </article>
 
 <style>
+  /*
+   * One grid for the whole page: a narrow column for the logo and the section
+   * names, a wide one for the words. Every row lines up on the same two edges.
+   */
   .about {
-    max-width: 1120px;
-    margin: 0 auto;
-    padding: clamp(2.5rem, 6vh, 4.5rem) clamp(1rem, 4vw, 3rem);
+    --names: 15rem;
+    max-width: 62rem;
+  }
+  .row {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 360px);
-    grid-template-rows: auto 1fr;
-    gap: 2rem clamp(2rem, 5vw, 4.5rem);
+    grid-template-columns: var(--names) minmax(0, 1fr);
+    column-gap: clamp(2rem, 5vw, 4rem);
+    padding: clamp(2rem, 4.5vh, 2.9rem) 0;
+    border-top: 1px solid color-mix(in oklch, var(--color-bone) 11%, transparent);
   }
-  .head {
-    grid-column: 1 / -1;
-    margin-bottom: 1rem;
-  }
-  .chapter-mark {
-    display: flex;
-    gap: 0.55rem;
-    font-family: var(--font-mono);
-    font-size: 0.7rem;
-    letter-spacing: 0.28em;
-    text-transform: uppercase;
-    color: var(--color-bone-dim);
-    margin-bottom: 1.25rem;
-  }
-  .num {
-    color: var(--color-amber);
-  }
-  .title {
-    font-family: var(--font-display);
-    font-weight: 300;
-    font-size: clamp(2.6rem, 6vw, 4.5rem);
-    line-height: 0.95;
-    letter-spacing: -0.02em;
-    margin: 0;
-  }
-  .title em {
-    color: var(--color-amber);
-    font-style: italic;
-    font-weight: 400;
-  }
-  .body {
-    max-width: 62ch;
-  }
-  .lead {
-    font-size: 1.25rem !important;
-    line-height: 1.55 !important;
-    font-family: var(--font-display);
-    font-style: italic;
-    margin: 0 0 1.6rem !important;
-  }
-  .lead strong {
-    color: var(--color-amber);
-    font-weight: 500;
-    font-style: italic;
-  }
-  .dropcap {
-    font-size: 3.6em;
-    font-weight: 400;
-    font-style: italic;
-    float: left;
-    line-height: 0.82;
-    padding-right: 0.12em;
-    padding-top: 0.08em;
-    color: var(--color-amber);
-    font-family: var(--font-display);
+  .hero {
+    align-items: center;
+    padding-top: 0.75rem;
+    border-top: 0;
   }
 
-  .sidebars {
-    display: flex;
-    flex-direction: column;
-    gap: 2rem;
-  }
-  .panel {
-    padding: 1.5rem 1.5rem 1.25rem;
-    background: color-mix(in oklch, var(--color-midnight) 50%, transparent);
-    border-radius: 3px;
-    border: 1px solid color-mix(in oklch, var(--color-bone) 7%, transparent);
+  .mark {
     position: relative;
+    max-width: 12.5rem;
   }
-  .panel::before {
+  .mark::before {
     content: '';
     position: absolute;
-    inset: -1px;
-    border: 1px dashed color-mix(in oklch, var(--color-amber) 18%, transparent);
-    border-radius: 3px;
-    pointer-events: none;
-    filter: url(#roughen);
-    opacity: 0.5;
+    inset: -8%;
+    border-radius: 50%;
+    background: radial-gradient(
+      circle,
+      rgba(245, 165, 91, 0.16),
+      rgba(209, 78, 141, 0.08) 45%,
+      transparent 70%
+    );
+    filter: blur(20px);
   }
-  .panel-head {
-    display: flex;
-    align-items: center;
-    gap: 0.6rem;
-    font-family: var(--font-mono);
-    font-size: 0.66rem;
-    letter-spacing: 0.28em;
-    text-transform: uppercase;
-    color: var(--color-bone-dim);
-    margin-bottom: 1.1rem;
+  .mark img {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: auto;
   }
-  .panel-head .num {
+
+  .hello {
+    margin: 0;
+    max-width: 16em;
+    font-family: var(--font-display);
+    font-weight: 300;
+    font-size: clamp(1.9rem, 1.15rem + 2.1vw, 3rem);
+    line-height: 1.12;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+
+  h2 {
+    margin: 0;
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-style: italic;
+    font-size: 1.4rem;
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+    color: var(--color-amber);
+    text-wrap: balance;
+  }
+
+  .prose {
+    max-width: 38rem;
+  }
+  .prose p {
+    margin: 0 0 1.15rem;
+    font-size: 1.0625rem;
+    line-height: 1.7;
+  }
+  .prose p:last-child {
+    margin-bottom: 0;
+  }
+  .nobr {
+    white-space: nowrap;
+  }
+  .reach a {
+    color: var(--color-bone);
+    text-decoration: underline;
+    text-decoration-color: color-mix(in oklch, var(--color-amber) 70%, transparent);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.22em;
+    transition: color 200ms ease;
+  }
+  .reach a:hover,
+  .reach a:focus-visible {
     color: var(--color-amber);
   }
-  .rows {
-    display: grid;
-    gap: 1rem;
-  }
-  .row-label {
-    display: block;
-    font-family: var(--font-mono);
-    font-size: 0.62rem;
-    letter-spacing: 0.24em;
-    text-transform: uppercase;
-    color: var(--color-bone-dimmer);
-    margin-bottom: 0.35rem;
-  }
-  .row ul {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.3rem 0.55rem;
-  }
-  .row li {
-    font-family: var(--font-mono);
-    font-size: 0.78rem;
-    color: var(--color-bone);
-    padding: 0.15rem 0.5rem;
-    background: color-mix(in oklch, var(--color-midnight-2) 70%, transparent);
+  .reach a:focus-visible {
+    outline: 2px solid var(--color-amber);
+    outline-offset: 3px;
     border-radius: 2px;
   }
-  .timeline {
-    list-style: none;
-    padding: 0;
+
+  .tools {
     margin: 0;
-    display: grid;
-    gap: 0.85rem;
+    max-width: 38rem;
   }
-  .timeline li {
+  .tools > div {
     display: grid;
-    grid-template-columns: 4rem 1fr;
-    gap: 0.75rem;
-    font-family: var(--font-mono);
-    font-size: 0.78rem;
-    line-height: 1.4;
-    padding-bottom: 0.75rem;
-    border-bottom: 1px dashed color-mix(in oklch, var(--color-bone) 10%, transparent);
+    grid-template-columns: 11.5rem minmax(0, 1fr);
+    column-gap: 1.5rem;
+    align-items: baseline;
+    padding: 0.55rem 0;
   }
-  .timeline li:last-child {
-    border-bottom: 0;
+  .tools > div:first-child {
+    padding-top: 0.1rem;
+  }
+  .tools > div:last-child {
     padding-bottom: 0;
   }
-  .t-year {
-    color: var(--color-amber);
-    font-size: 0.74rem;
-    letter-spacing: 0.12em;
+  .tools dt {
+    font-size: 1.0625rem;
+    line-height: 1.4;
   }
-  .t-body {
+  .tools dd {
+    margin: 0;
+    font-size: 1.0625rem;
+    line-height: 1.4;
     color: var(--color-bone-dim);
   }
 
-  @media (max-width: 900px) {
-    .about {
-      grid-template-columns: 1fr;
+  .reach {
+    margin: 0;
+    font-family: var(--font-display);
+    font-weight: 300;
+    font-size: clamp(1.3rem, 1rem + 1.1vw, 1.8rem);
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+    overflow-wrap: anywhere;
+  }
+
+  /* Not enough width for two columns: section names sit above their text. */
+  @media (max-width: 1040px) {
+    .row {
+      grid-template-columns: minmax(0, 1fr);
+      row-gap: 1rem;
+      padding: 2rem 0;
+    }
+    .hero {
+      row-gap: 1.75rem;
+      padding-top: 0.5rem;
+    }
+    .mark {
+      max-width: 9.5rem;
+    }
+  }
+  @media (max-width: 420px) {
+    .tools > div {
+      grid-template-columns: minmax(0, 1fr);
+      row-gap: 0.1rem;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .reach a {
+      transition: none;
     }
   }
 </style>

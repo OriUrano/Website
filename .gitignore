@@ -9,3 +9,8 @@ node_modules
 !.vscode/extensions.json
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
+
+# Raw exports (uncompressed renders, 1.9 GB). `npm run media` turns them into
+# the web-sized files in src/lib/media, which are committed.
+/portfolio/
+__pycache__/

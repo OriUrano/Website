@@ -1,0 +1,494 @@
+{
+  "brand": {
+    "logo": {
+      "source": "Illustrator/Personal Logo/DIMAB_PERSONALLogo-Long.png",
+      "crop": { "x": 51, "y": 533, "w": 1709, "h": 734 },
+      "width": 640,
+      "output": "logo.webp"
+    },
+    "mark": {
+      "source": "Illustrator/Personal Logo/DIMAB_PERSONALLogo-Simple.png",
+      "crop": { "x": 218, "y": 76, "w": 1360, "h": 1684 },
+      "width": 560,
+      "output": "mark.webp"
+    },
+    "favicon": {
+      "source": "Illustrator/Personal Logo/DIMAB_PERSONALLogo-Simple.png",
+      "crop": { "x": 218, "y": 76, "w": 1360, "h": 1684 },
+      "pad": { "size": 256, "inset": 0.05, "outline": 7 },
+      "output": "static/favicon.png"
+    }
+  },
+
+  "galleries": [
+    {
+      "slug": "animation",
+      "label": "animation",
+      "intro": "Rigged and hand-drawn animation, from a finished character piece down to the rough tests."
+    },
+    {
+      "slug": "motion",
+      "label": "motion graphics",
+      "intro": "Shape tweens, type and logo animation built in After Effects."
+    },
+    {
+      "slug": "illustration",
+      "label": "illustration",
+      "intro": "Character design and background painting."
+    },
+    {
+      "slug": "identity",
+      "label": "logos & identity",
+      "intro": "Two logos, from the first page of thumbnails to the final vector artwork."
+    },
+    {
+      "slug": "3d",
+      "label": "3D modeling",
+      "intro": "First models in Blender: hard-surface exercises, a low-poly scene and a printable keychain."
+    }
+  ],
+
+  "terms": [
+    { "slug": "trimester-1", "label": "trimester 1" }
+  ],
+
+  "categories": [
+    { "slug": "animations", "label": "animations" },
+    { "slug": "character-design", "label": "character design" },
+    { "slug": "graphic-design", "label": "graphic design" },
+    { "slug": "motion-graphics", "label": "motion graphics" },
+    { "slug": "sketchings", "label": "sketchings" },
+    { "slug": "3d-modeling", "label": "3D modeling" }
+  ],
+
+  "selected": [
+    "rig-animation",
+    "mau-scarf",
+    "emotion-blobs",
+    "personal-logo-mark",
+    "cupcake-jump",
+    "city-block",
+    "logo-animation",
+    "desert-background",
+    "mau-turnaround",
+    "name-treatments",
+    "personal-logo-sketches",
+    "keychain",
+    "cda-logo",
+    "name-morph",
+    "low-poly-character",
+    "logo-spin",
+    "phone-scroll"
+  ],
+
+  "works": [
+    {
+      "id": "rig-animation",
+      "source": "Harmony/DIMAB_TheGreeRigAnimation.mov",
+      "gallery": "animation",
+      "term": "trimester-1",
+      "category": "animations",
+      "title": "The Gree Rig Animation",
+      "alt": "A pale, long-faced figure in a grey coat and red scarf walks across a purple moonlit field of face-shaped trees, stops, crouches and screams with clawed hands.",
+      "caption": "A rigged cut-out character walks across a night scene, stops, crouches and screams. Built and animated in Toon Boom Harmony as the final piece of the rigging unit.",
+      "tool": "Toon Boom Harmony",
+      "year": 2026,
+      "poster": 9.5
+    },
+    {
+      "id": "cupcake-jump",
+      "source": "Harmony/Jumping Animation/DIMAB_JumpingAnimation.gif",
+      "gallery": "animation",
+      "term": "trimester-1",
+      "category": "animations",
+      "title": "Cupcake Jump",
+      "alt": "A cupcake character with pink sprinkled frosting and a purple bow squashes down, leaps off a dinner plate, lands flat and springs back, on a table set with plates.",
+      "caption": "A jump for a cupcake character, using anticipation, squash and stretch and a ground shadow that changes with height. Animated in Toon Boom Harmony over a drawn table background.",
+      "tool": "Toon Boom Harmony",
+      "year": 2026,
+      "poster": 0
+    },
+    {
+      "id": "cat-ball-bounce",
+      "source": "Photoshop/DIMAB_BouncingBall.gif",
+      "gallery": "animation",
+      "term": "trimester-1",
+      "category": "animations",
+      "title": "Cat Ball Bounce",
+      "alt": "A grey cat-faced ball with pointed ears drops, squashes flat on orange ground and bounces back up in front of a cartoon dome house.",
+      "caption": "A twelve-frame bouncing ball drawn frame by frame in Photoshop, with squash and stretch and a face that changes expression through the bounce. The ball is hand-drawn; the backdrop is a video game screenshot.",
+      "tool": "Photoshop",
+      "year": 2026,
+      "poster": 0
+    },
+    {
+      "id": "crow-takes-flight",
+      "source": "Photoshop/WU_SPEED_ANIM.gif",
+      "gallery": "animation",
+      "term": "trimester-1",
+      "category": "animations",
+      "title": "Crow Takes Flight",
+      "alt": "A dark crow silhouette perched on a park bench under red autumn trees flaps its wings and flies off to the upper right.",
+      "caption": "An eleven-frame animation of a crow taking off from a bench, drawn frame by frame in Photoshop as a flat silhouette. The crow is hand-drawn; the autumn park backdrop is a stock image.",
+      "tool": "Photoshop",
+      "year": 2026,
+      "poster": 0.8
+    },
+    {
+      "id": "name-morph",
+      "source": "Harmony/DIMAB_Name.gif",
+      "gallery": "animation",
+      "term": "trimester-1",
+      "category": "animations",
+      "title": "Name Letter Morph",
+      "alt": "The name DIMA in thick black-outlined letters coloured purple, cyan, magenta and yellow; the D melts and morphs into two stacked dice, one red and one blue.",
+      "caption": "Hand-drawn lettering in which the D of DIMA morphs, frame by frame, into a pair of stacked dice. Animated in Toon Boom Harmony.",
+      "tool": "Toon Boom Harmony",
+      "year": 2026,
+      "poster": 0
+    },
+    {
+      "id": "swirling-dots",
+      "source": "Harmony/DIMAB_Dots.gif",
+      "gallery": "animation",
+      "term": "trimester-1",
+      "category": "animations",
+      "title": "Swirling Dots",
+      "alt": "A mint green dot and a red-pink dot enter from the left, stretch into streaks, spiral around each other in the centre of a white frame and fly off to the right.",
+      "caption": "A frame-by-frame drawing exercise in Toon Boom Harmony: two coloured dots stretch into smears, circle each other and leave the frame.",
+      "tool": "Toon Boom Harmony",
+      "year": 2026,
+      "poster": 1.36
+    },
+    {
+      "id": "blob-kiss",
+      "source": "Harmony/DIMAB_Tweening.gif",
+      "gallery": "animation",
+      "term": "trimester-1",
+      "category": "animations",
+      "title": "Blob Kiss Tween",
+      "alt": "A pale blue circle with two black eyes and a small w-shaped mouth; the face slides to the right edge and a small red heart outline pops out beside it.",
+      "caption": "A short tweening exercise in Toon Boom Harmony: a round face turns to one side and blows a heart, with the features moved by interpolated keyframes.",
+      "tool": "Toon Boom Harmony",
+      "year": 2026,
+      "poster": 1.16
+    },
+    {
+      "id": "cat-and-yarn",
+      "source": "Harmony/ChudCat.gif",
+      "gallery": "animation",
+      "term": "trimester-1",
+      "category": "animations",
+      "title": "Cat and Yarn Ball",
+      "alt": "Black line drawing on white of a seated cat with whiskers batting a scribbled ball of yarn back and forth with one front paw.",
+      "caption": "A rough frame-by-frame line animation of a seated cat pawing a ball of yarn, drawn in Toon Boom Harmony.",
+      "tool": "Toon Boom Harmony",
+      "year": 2026,
+      "poster": 0
+    },
+    {
+      "id": "rising-rocks-rough",
+      "source": "Harmony/TOPH.gif",
+      "gallery": "animation",
+      "term": "trimester-1",
+      "category": "animations",
+      "title": "Toph Rising Rocks Rough",
+      "alt": "Rough black line animation on white of a simple mannequin figure stepping and punching while rock pillars burst from the ground line and shatter into scribbled debris.",
+      "caption": "A rough frame-by-frame action test drawn in Toon Boom Harmony: a mannequin figure strikes poses as rock pillars rise from the ground and break apart.",
+      "tool": "Toon Boom Harmony",
+      "year": 2026,
+      "poster": 1.92
+    },
+    {
+      "id": "staff-strike-rough",
+      "source": "Harmony/AVATAR.gif",
+      "gallery": "animation",
+      "term": "trimester-1",
+      "category": "animations",
+      "title": "Avatar Staff Strike Rough",
+      "alt": "Rough black line animation on white of a mannequin figure swinging a long staff through several poses and smashing a flying cube into scribbled fragments.",
+      "caption": "Key poses only, no in-betweens: a figure swings a staff and strikes a cube. A rough action test drawn in Toon Boom Harmony.",
+      "tool": "Toon Boom Harmony",
+      "year": 2026,
+      "poster": 0.48
+    },
+    {
+      "id": "squash-and-stretch-heads",
+      "source": "Harmony/Jumping Animation/DIMAB_Nodes.gif",
+      "gallery": "animation",
+      "term": "trimester-1",
+      "category": "animations",
+      "title": "Squash and Stretch Heads",
+      "alt": "A drawn head of a brown-haired man with a moustache and a yellow smiley face bounce and squash across a white frame; the smiley grows a toothy grin and flattens.",
+      "caption": "A Toon Boom Harmony exercise in moving and deforming drawings: a head and a smiley face are slid, squashed and stretched across the frame.",
+      "tool": "Toon Boom Harmony",
+      "year": 2026,
+      "poster": 0.48
+    },
+
+    {
+      "id": "emotion-blobs",
+      "source": "After Effects/DIMAB_EmotionBlobs.mp4",
+      "gallery": "motion",
+      "term": "trimester-1",
+      "category": "motion-graphics",
+      "title": "Emotion Blobs",
+      "alt": "A blob character morphs through five moods — olive Apathy, orange Busy on crutches, blue Lonely, red Stress reading a book, purple Tired asleep — beside a white text definition of each.",
+      "caption": "Five hand-drawn blob characters, one per emotion, morph from one into the next while the matching word and definition cross-fade beside them. Animated in After Effects with shape tweening between keyframed vector paths.",
+      "tool": "After Effects",
+      "year": 2026,
+      "poster": 3.5
+    },
+    {
+      "id": "logo-animation",
+      "source": "After Effects/Personal Logo/PL_Full.gif",
+      "gallery": "motion",
+      "term": "trimester-1",
+      "category": "motion-graphics",
+      "title": "Personal Logo Animation",
+      "alt": "A black axolotl and a white axolotl circle each other like a yin-yang and spin while the name Dmitrii Bobykin slides out from behind them in script lettering, on a dark background.",
+      "caption": "The personal logo — two axolotls arranged as a yin-yang — spins in two eased half-turns while the name slides out from behind it with motion blur. Animated in After Effects from the Illustrator artwork.",
+      "tool": "After Effects",
+      "year": 2026,
+      "poster": 4.9,
+      "flatten": "#15102a"
+    },
+    {
+      "id": "logo-spin",
+      "source": "After Effects/Personal Logo/PL_JustSpin.gif",
+      "gallery": "motion",
+      "term": "trimester-1",
+      "category": "motion-graphics",
+      "title": "Logo Mark Spin",
+      "alt": "A black axolotl and a white axolotl curled around each other in a yin-yang shape rotate together through a full turn, with no lettering.",
+      "caption": "The logo mark on its own, turning in two eased half-turns that return to the starting position so it loops without a seam. Animated in After Effects.",
+      "tool": "After Effects",
+      "year": 2026,
+      "flatten": "#15102a",
+      "poster": 0
+    },
+    {
+      "id": "name-treatments",
+      "source": "After Effects/DIMAB_GraphicNames.gif",
+      "gallery": "motion",
+      "term": "trimester-1",
+      "category": "motion-graphics",
+      "title": "Animated Name Treatments",
+      "alt": "The name Dmitrii Bobykin in white script and DIMA in bold capitals animate four ways on a dark background: a 3D flip, typed-on script, a colour band wiping through letters, and letters dropping in.",
+      "caption": "Four text animations on one canvas: a 3D flip, a typewriter reveal, a colour band that wipes through the letters of DIMA, and letters dropping into place. Built in After Effects with text animators and effects.",
+      "tool": "After Effects",
+      "year": 2026,
+      "poster": 4.9
+    },
+    {
+      "id": "phone-scroll",
+      "source": "After Effects/DIMAB_PhoneScrolling.avi",
+      "gallery": "motion",
+      "term": "trimester-1",
+      "category": "motion-graphics",
+      "title": "Phone Scrolling Loop",
+      "alt": "A flat-colour hand holds a tilted white phone while the thumb swipes up and a red card scrolls off the screen and is replaced by the next one.",
+      "caption": "A thumb swipes a feed of cards up a phone screen, the phone rocking slightly on each swipe. Made in After Effects from vector shapes, with a mask keeping the cards inside the screen.",
+      "tool": "After Effects",
+      "year": 2026,
+      "crop": { "x": 590, "y": 90, "w": 704, "h": 880 },
+      "flatten": "#ffffff",
+      "poster": 0
+    },
+
+    {
+      "id": "mau-scarf",
+      "source": "Photoshop/MAU.png",
+      "gallery": "illustration",
+      "term": "trimester-1",
+      "category": "character-design",
+      "title": "Mau Character Sheet",
+      "alt": "Greyscale character sheet of Mau, a black cat with huge white eyes and a grey scarf blowing behind it, with a small silhouette above, the title Mau! in large script lettering and the words Curiosity, Determination, Whimsy.",
+      "caption": "Mau, a non-human character designed around a strong silhouette and three personality words, with a scarf that trails behind. Drawn in Photoshop in greyscale with inked outlines and flat shading.",
+      "tool": "Photoshop",
+      "year": 2026
+    },
+    {
+      "id": "mau-turnaround",
+      "source": "Harmony/DimaB_NHCAnimatedTurnaround.gif",
+      "gallery": "illustration",
+      "term": "trimester-1",
+      "category": "character-design",
+      "title": "Mau Turnaround",
+      "alt": "A black cartoon cat with tall pink-lined ears, large white eyes and a lilac scarf shown rotating through front, three-quarter, side and back views on white.",
+      "caption": "Mau in colour, turned through six views — front, three-quarter, profile and back — and looped so the character rotates. Clean vector line and flat colour in Toon Boom Harmony.",
+      "tool": "Toon Boom Harmony",
+      "year": 2026,
+      "poster": 0.16
+    },
+
+    {
+      "id": "personal-logo-mark",
+      "source": "Illustrator/Personal Logo/DIMAB_PERSONALLogo-Simple.png",
+      "gallery": "identity",
+      "term": "trimester-1",
+      "category": "graphic-design",
+      "title": "Personal Logo Mark",
+      "alt": "Circular emblem of two smiling axolotls with frilled gills and freckled faces, one black and one white, curled head-to-tail like a yin-yang symbol.",
+      "caption": "The personal logo on its own, with no lettering: two axolotls, one black and one white, curled into a yin-yang. Black-and-white vector art drawn in Illustrator.",
+      "tool": "Illustrator",
+      "year": 2026,
+      "crop": { "x": 218, "y": 76, "w": 1360, "h": 1684 },
+      "inset": true
+    },
+    {
+      "id": "personal-logo-full",
+      "source": "Illustrator/Personal Logo/DIMAB_PERSONALLogo-Long.png",
+      "gallery": "identity",
+      "term": "trimester-1",
+      "category": "graphic-design",
+      "title": "Personal Logo, Full Lockup",
+      "alt": "Horizontal logo: a circular mark of two axolotls, one black and one white, swirling like a yin-yang, beside the name Dmitrii Bobykin in two lines of script lettering.",
+      "caption": "The long lockup: the mark on the left with the full name wordmark on the right. This is the version used in the corner of this site.",
+      "tool": "Illustrator",
+      "year": 2026,
+      "crop": { "x": 51, "y": 533, "w": 1709, "h": 734 },
+      "inset": true
+    },
+    {
+      "id": "personal-logo-initials",
+      "source": "Illustrator/Personal Logo/DIMAB_PERSONALLogo-Short.png",
+      "gallery": "identity",
+      "term": "trimester-1",
+      "category": "graphic-design",
+      "title": "Personal Logo, Initials",
+      "alt": "Logo with a circular mark of two axolotls, one black and one white, swirling like a yin-yang, next to the stacked script initials D and B.",
+      "caption": "The short lockup, pairing the mark with the stacked initials D and B for places where the full name will not fit.",
+      "tool": "Illustrator",
+      "year": 2026,
+      "crop": { "x": 44, "y": 199, "w": 1663, "h": 1340 },
+      "inset": true
+    },
+    {
+      "id": "personal-logo-sketches",
+      "source": "Photoshop/SK_PERSONAL_LOGO.png",
+      "gallery": "identity",
+      "term": "trimester-1",
+      "category": "sketchings",
+      "title": "Personal Logo Sketches",
+      "alt": "Fifteen rough black line sketches of personal logo ideas on white, including an otter, cats, an axolotl, DB monograms, a moon, a boba cup, a butterfly, an eye and a flower, each with a handwritten label.",
+      "caption": "Fifteen thumbnail ideas for the personal logo, mixing animal mascots with DB monograms. The yin-yang axolotls in the top row became the final mark. Sketched in Photoshop.",
+      "tool": "Photoshop",
+      "year": 2026
+    },
+    {
+      "id": "cda-logo",
+      "source": "Illustrator/DIMAB_CDALogo.png",
+      "gallery": "identity",
+      "term": "trimester-1",
+      "category": "graphic-design",
+      "title": "CDA Class Logo",
+      "alt": "A logo character built from letters: a red letter A as a pointed hat with a pom-pom, above a black ampersand flanked by an outlined C and D, with two red ovals as feet.",
+      "caption": "A logo for the Computer & Digital Animation class. The letters C, & and D form a small figure wearing the red A as a hat. Drawn as vector shapes in Illustrator.",
+      "tool": "Illustrator",
+      "year": 2026,
+      "flatten": "#ffffff",
+      "margin": 0.08
+    },
+    {
+      "id": "cda-logo-sketches",
+      "source": "Photoshop/Sketches_for_cda_logo.png",
+      "gallery": "identity",
+      "term": "trimester-1",
+      "category": "sketchings",
+      "title": "CDA Logo Sketches",
+      "alt": "Twenty rough black line sketches of logo ideas for the letters CDA in a hand-drawn grid, including interlocking letters, an ampersand, a computer monitor and gnomes in pointed hats.",
+      "caption": "Twenty thumbnails for the class logo, trying letter arrangements, an ampersand, a monitor and the gnome-hat idea that the final design grew from. Sketched in Photoshop.",
+      "tool": "Photoshop",
+      "year": 2026
+    },
+    {
+      "id": "desert-background",
+      "source": "Photoshop/BG_for_Joshua.png",
+      "gallery": "illustration",
+      "term": "trimester-1",
+      "category": "graphic-design",
+      "title": "Desert Mesa Background",
+      "alt": "Cartoon desert landscape with tan and orange mesas, purple distant hills, a yellow sun, white clouds, green scrub, a tumbleweed and a pile of wooden planks on sand.",
+      "caption": "A wide desert background painted in Photoshop with flat colour, bold brush outlines and soft shading on the sand. Laid out at 16:9 as a backdrop for animation.",
+      "tool": "Photoshop",
+      "year": 2026
+    },
+
+    {
+      "id": "city-block",
+      "source": "Blender/Screenshot 2026-09-11 111758.png",
+      "gallery": "3d",
+      "term": "trimester-1",
+      "category": "3d-modeling",
+      "title": "Low-Poly City Block",
+      "alt": "Grey 3D model of a six-storey building with rows of framed windows, an arched entrance and door, three layered cone trees and a two-lane road on a flat base.",
+      "caption": "A low-poly street scene modeled in Blender: a tall building with inset window frames and arched ground-floor openings, three stacked-cone trees and a road with raised lane markings. Shown as a viewport capture.",
+      "tool": "Blender",
+      "year": 2026
+    },
+    {
+      "id": "wine-glass",
+      "source": "Blender/Screenshot 2026-09-15 144702.png",
+      "gallery": "3d",
+      "term": "trimester-1",
+      "category": "3d-modeling",
+      "title": "Wine Glass",
+      "alt": "Grey 3D model of a stemmed wine glass with a wide faceted bowl, thin stem and round disc base, standing on Blender's grid.",
+      "caption": "A wine glass made in Blender by extruding and scaling the rings of a cylinder into a bowl, stem and base.",
+      "tool": "Blender",
+      "year": 2026
+    },
+    {
+      "id": "monkey-head",
+      "source": "Blender/Screenshot 2026-09-15 145401.png",
+      "gallery": "3d",
+      "term": "trimester-1",
+      "category": "3d-modeling",
+      "title": "Edited Monkey Head",
+      "alt": "Grey low-poly monkey head in Blender with black wireframe edges and its forehead stretched upward into a tall boxy dome.",
+      "caption": "An edit-mode exercise: Blender's built-in monkey head with the top of the skull extruded upward, shown with wireframe edges over solid shading.",
+      "tool": "Blender",
+      "year": 2026
+    },
+    {
+      "id": "low-poly-character",
+      "source": "Blender/Screenshot 2026-09-15 151739.png",
+      "gallery": "3d",
+      "term": "trimester-1",
+      "category": "3d-modeling",
+      "title": "Low-Poly Character",
+      "alt": "Grey low-poly 3D figure with a blocky head, two stalk-like ears, square eyes, a wide mouth, bulky bent arms and bent legs, standing on Blender's grid.",
+      "caption": "A character built in Blender from faceted primitives, with a blocky head, stalk ears, thick curved arms and a stepping pose. Shown as a viewport capture.",
+      "tool": "Blender",
+      "year": 2026
+    },
+    {
+      "id": "table",
+      "source": "Blender/DIMAB_SUPERDUPERAWESOMETABLE.png",
+      "gallery": "3d",
+      "term": "trimester-1",
+      "category": "3d-modeling",
+      "title": "Table",
+      "alt": "Grey 3D model of a four-legged table seen from a low angle in the Blender viewport, with a two-layer top, square legs and block feet.",
+      "caption": "The first Blender model: a table made from scaled and duplicated cubes, with a stepped two-layer top on four square legs with block feet.",
+      "tool": "Blender",
+      "year": 2026,
+      "crop": { "x": 2545, "y": 156, "w": 2180, "h": 1712 }
+    },
+    {
+      "id": "keychain",
+      "source": "@derived/keychain-render.png",
+      "gallery": "3d",
+      "term": "trimester-1",
+      "category": "3d-modeling",
+      "title": "Name Tag Keychain",
+      "alt": "Slim tag with rounded ends and a keyring hole at the left, carrying raised script lettering that reads Dima :3.",
+      "caption": "A keychain tag modeled in Blender for 3D printing: a thin base plate with a keyring hole, and the name and a :3 face raised in script lettering. Shown as a plain render of the model.",
+      "tool": "Blender",
+      "year": 2026,
+      "crop": { "x": 84, "y": 337, "w": 1432, "h": 526 },
+      "inset": true
+    }
+  ]
+}

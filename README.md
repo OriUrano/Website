@@ -1,6 +1,6 @@
-# oriurano.dev
+# Dmitrii Bobykin — portfolio
 
-Personal site. SvelteKit + Tailwind v4 + MDsveX, prerendered static, served from S3 behind CloudFront.
+Animation and design portfolio, served at oriurano.dev. SvelteKit + Tailwind v4, prerendered static, served from S3 behind CloudFront.
 
 ## local
 
@@ -15,42 +15,71 @@ Opens on http://localhost:5173.
 
 ```
 src/
-  routes/               SvelteKit pages (trailing-slash routes, all prerendered)
+  routes/
+    +page.svelte          Selected work (front page)
+    work/[gallery]/       One page per gallery: animation, motion, illustration, identity, 3d
+    work/[term=term]/     One page per school term (trimester-1): everything, sorted by category
+    about/                About page, with the email address
   lib/
-    components/         Nav, Footer, Starfield, Avatar, ProjectCard, Chapter
-    data/               Glob-loaders for projects and blog posts
-    content/
-      projects/*.md     Project write-ups (frontmatter + markdown via MDsveX)
-      blog/*.md         Blog posts (same shape; add `draft: true` to hide)
+    site.ts               Name, sidebar blurb, email address — edit these here
+    data/works.json       Every piece: source file, gallery, title, tool, year, alt text
+    data/works.ts         Joins works.json with the converted media
+    media/                Web-sized images and clips (generated, committed)
+    components/           Sidebar, Gallery (masonry grid), Lightbox, PageHead, Starfield
+scripts/
+  build-media.mjs         Raw exports → src/lib/media   (npm run media)
+  derive-sources.py       Keychain render, the one piece with no image of its own (needs Blender)
+  shoot.mjs               Headless-browser screenshots, for checking layout
 static/
-  avatar.png            GitHub avatar copy
-  favicon.svg           Sigil mark
+  favicon.png             The logo mark
+portfolio/                Raw exports. NOT committed (1.9 GB of uncompressed renders)
 .github/workflows/
-  deploy.yml            Build, sync to S3, invalidate CloudFront
+  deploy.yml              Build, sync to S3, invalidate CloudFront
 ```
 
-## adding a project
+## adding or changing a piece
 
-1. Create `src/lib/content/projects/my-slug.md` with frontmatter:
+1. Put the exported file somewhere under `portfolio/Dima CDA Submission Folder/`.
+2. Add an entry to the `works` list in `src/lib/data/works.json`:
 
-   ```markdown
-   ---
-   title: my thing
-   summary: one-line pitch
-   year: 2026
-   tags: [svelte, weekend]
-   repo: https://github.com/OriUrano/my-thing
-   link: https://example.com
-   ---
-
-   Markdown body here.
+   ```json
+   {
+     "id": "my-new-piece",
+     "source": "Harmony/MyNewPiece.gif",
+     "gallery": "animation",
+     "term": "trimester-1",
+     "category": "animations",
+     "title": "My New Piece",
+     "alt": "What is visible, for screen readers.",
+     "tool": "Toon Boom Harmony",
+     "year": 2026
+   }
    ```
 
-2. It appears automatically in `/projects/` and gets a detail page at `/projects/my-slug/`.
+   Opened, a piece shows its title on the left and its tool and year on the right. The older
+   entries also carry a `caption` (a sentence or two about the piece); it is not shown anywhere
+   at the moment and can be left out.
 
-## adding a blog post
+   Optional keys: `crop` (`{x, y, w, h}` in source pixels), `flatten` (a colour to put behind
+   transparent artwork), `margin` (padding around flattened art, as a fraction), `poster`
+   (seconds into a clip to use as its still), `inset` (light art with no background: shown
+   floating on a dark tile instead of filling it).
 
-Same shape under `src/lib/content/blog/`. Use `date: YYYY-MM-DD` instead of `year`. Posts with `draft: true` are hidden from the index.
+3. Run `npm run media`. It needs `ffmpeg` on your PATH and only converts what changed.
+4. To feature it on the front page, add its `id` to the `selected` list in the same file.
+
+Stills become WebP; GIFs and video become small looping H.264 clips, which is why 1.9 GB of
+exports turns into about 13 MB. The front page order is the order of `selected`; a gallery's
+order is the order of `works`.
+
+Galleries are the `galleries` list in `works.json`: a name, plus a one-line `intro` that is
+only used as the page's description for search engines.
+
+Every piece also names a `term` and a `category`. Each entry in the `terms` list gets a page
+(`/work/trimester-1/`) and a sidebar link, showing all of that term's pieces under a heading per
+category, in the order of the `categories` list. For a new term, add it to `terms` and use its
+slug on the new pieces; a category with nothing in it for that term is left off the page.
+A new gallery gets its page and its sidebar link automatically.
 
 ## deploy
 

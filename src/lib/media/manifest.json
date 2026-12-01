@@ -1,0 +1,368 @@
+{
+  "works": {
+    "rig-animation": {
+      "hash": "21a2351d7b9fc744",
+      "kind": "animation",
+      "width": 1920,
+      "height": 1080,
+      "duration": 10.58,
+      "files": [
+        "rig-animation.mp4",
+        "rig-animation.thumb.mp4",
+        "rig-animation.poster.webp"
+      ]
+    },
+    "cupcake-jump": {
+      "hash": "e9ce2ecafabe6d7d",
+      "kind": "animation",
+      "width": 1920,
+      "height": 1080,
+      "duration": 2.6,
+      "files": [
+        "cupcake-jump.mp4",
+        "cupcake-jump.thumb.mp4",
+        "cupcake-jump.poster.webp"
+      ]
+    },
+    "cat-ball-bounce": {
+      "hash": "556e2e40e919a69c",
+      "kind": "animation",
+      "width": 1920,
+      "height": 1370,
+      "duration": 0.6,
+      "files": [
+        "cat-ball-bounce.mp4",
+        "cat-ball-bounce.thumb.mp4",
+        "cat-ball-bounce.poster.webp"
+      ]
+    },
+    "crow-takes-flight": {
+      "hash": "7c61f0b8d9527b77",
+      "kind": "animation",
+      "width": 1920,
+      "height": 1370,
+      "duration": 1.1,
+      "files": [
+        "crow-takes-flight.mp4",
+        "crow-takes-flight.thumb.mp4",
+        "crow-takes-flight.poster.webp"
+      ]
+    },
+    "name-morph": {
+      "hash": "8ceaf3494c4d262a",
+      "kind": "animation",
+      "width": 1920,
+      "height": 1080,
+      "duration": 2.4,
+      "files": [
+        "name-morph.mp4",
+        "name-morph.thumb.mp4",
+        "name-morph.poster.webp"
+      ]
+    },
+    "swirling-dots": {
+      "hash": "8dfedce494196367",
+      "kind": "animation",
+      "width": 1920,
+      "height": 1080,
+      "duration": 2.4,
+      "files": [
+        "swirling-dots.mp4",
+        "swirling-dots.thumb.mp4",
+        "swirling-dots.poster.webp"
+      ]
+    },
+    "blob-kiss": {
+      "hash": "cb713650c3a8d944",
+      "kind": "animation",
+      "width": 1920,
+      "height": 1080,
+      "duration": 1.2,
+      "files": [
+        "blob-kiss.mp4",
+        "blob-kiss.thumb.mp4",
+        "blob-kiss.poster.webp"
+      ]
+    },
+    "cat-and-yarn": {
+      "hash": "6d7f842a40a83e77",
+      "kind": "animation",
+      "width": 1920,
+      "height": 1080,
+      "duration": 0.64,
+      "files": [
+        "cat-and-yarn.mp4",
+        "cat-and-yarn.thumb.mp4",
+        "cat-and-yarn.poster.webp"
+      ]
+    },
+    "rising-rocks-rough": {
+      "hash": "fb60b0e4eee1c127",
+      "kind": "animation",
+      "width": 1920,
+      "height": 1080,
+      "duration": 2.52,
+      "files": [
+        "rising-rocks-rough.mp4",
+        "rising-rocks-rough.thumb.mp4",
+        "rising-rocks-rough.poster.webp"
+      ]
+    },
+    "staff-strike-rough": {
+      "hash": "6c5ea29a18316fce",
+      "kind": "animation",
+      "width": 1920,
+      "height": 1080,
+      "duration": 1.44,
+      "files": [
+        "staff-strike-rough.mp4",
+        "staff-strike-rough.thumb.mp4",
+        "staff-strike-rough.poster.webp"
+      ]
+    },
+    "squash-and-stretch-heads": {
+      "hash": "6ba00bdc148ec4b3",
+      "kind": "animation",
+      "width": 1920,
+      "height": 1080,
+      "duration": 1.2,
+      "files": [
+        "squash-and-stretch-heads.mp4",
+        "squash-and-stretch-heads.thumb.mp4",
+        "squash-and-stretch-heads.poster.webp"
+      ]
+    },
+    "emotion-blobs": {
+      "hash": "7fd43e81046f96f4",
+      "kind": "animation",
+      "width": 1920,
+      "height": 1080,
+      "duration": 10,
+      "files": [
+        "emotion-blobs.mp4",
+        "emotion-blobs.thumb.mp4",
+        "emotion-blobs.poster.webp"
+      ]
+    },
+    "logo-animation": {
+      "hash": "787065d715900dc0",
+      "kind": "animation",
+      "width": 1920,
+      "height": 1080,
+      "duration": 5,
+      "files": [
+        "logo-animation.mp4",
+        "logo-animation.thumb.mp4",
+        "logo-animation.poster.webp"
+      ]
+    },
+    "logo-spin": {
+      "hash": "49cf29cc4bb9a63a",
+      "kind": "animation",
+      "width": 1080,
+      "height": 1080,
+      "duration": 5,
+      "files": [
+        "logo-spin.mp4",
+        "logo-spin.thumb.mp4",
+        "logo-spin.poster.webp"
+      ]
+    },
+    "name-treatments": {
+      "hash": "5b094aaf37827f78",
+      "kind": "animation",
+      "width": 1920,
+      "height": 1080,
+      "duration": 5,
+      "files": [
+        "name-treatments.mp4",
+        "name-treatments.thumb.mp4",
+        "name-treatments.poster.webp"
+      ]
+    },
+    "phone-scroll": {
+      "hash": "c882ff38a89f1cd1",
+      "kind": "animation",
+      "width": 704,
+      "height": 880,
+      "duration": 1.5,
+      "files": [
+        "phone-scroll.mp4",
+        "phone-scroll.thumb.mp4",
+        "phone-scroll.poster.webp"
+      ]
+    },
+    "mau-scarf": {
+      "hash": "0b21be4926073683",
+      "kind": "image",
+      "width": 1650,
+      "height": 2200,
+      "files": [
+        "mau-scarf.webp",
+        "mau-scarf.thumb.webp"
+      ]
+    },
+    "mau-turnaround": {
+      "hash": "58d214aeae0db356",
+      "kind": "animation",
+      "width": 1920,
+      "height": 1080,
+      "duration": 0.96,
+      "files": [
+        "mau-turnaround.mp4",
+        "mau-turnaround.thumb.mp4",
+        "mau-turnaround.poster.webp"
+      ]
+    },
+    "personal-logo-mark": {
+      "hash": "700cfc20123b8c1e",
+      "kind": "image",
+      "width": 1360,
+      "height": 1684,
+      "files": [
+        "personal-logo-mark.webp",
+        "personal-logo-mark.thumb.webp"
+      ]
+    },
+    "personal-logo-full": {
+      "hash": "928ff3a30f561428",
+      "kind": "image",
+      "width": 1709,
+      "height": 734,
+      "files": [
+        "personal-logo-full.webp",
+        "personal-logo-full.thumb.webp"
+      ]
+    },
+    "personal-logo-initials": {
+      "hash": "ff8818253edf0d75",
+      "kind": "image",
+      "width": 1663,
+      "height": 1340,
+      "files": [
+        "personal-logo-initials.webp",
+        "personal-logo-initials.thumb.webp"
+      ]
+    },
+    "personal-logo-sketches": {
+      "hash": "3fea8d3cb09f21a0",
+      "kind": "image",
+      "width": 2100,
+      "height": 1500,
+      "files": [
+        "personal-logo-sketches.webp",
+        "personal-logo-sketches.thumb.webp"
+      ]
+    },
+    "cda-logo": {
+      "hash": "ce548faa82bb1610",
+      "kind": "image",
+      "width": 1248,
+      "height": 1684,
+      "files": [
+        "cda-logo.webp",
+        "cda-logo.thumb.webp"
+      ]
+    },
+    "cda-logo-sketches": {
+      "hash": "030b59ca1f1170a0",
+      "kind": "image",
+      "width": 2100,
+      "height": 1500,
+      "files": [
+        "cda-logo-sketches.webp",
+        "cda-logo-sketches.thumb.webp"
+      ]
+    },
+    "desert-background": {
+      "hash": "b2a9fb1c486737ca",
+      "kind": "image",
+      "width": 2200,
+      "height": 1238,
+      "files": [
+        "desert-background.webp",
+        "desert-background.thumb.webp"
+      ]
+    },
+    "city-block": {
+      "hash": "bbc8cc5f1ae1bcbe",
+      "kind": "image",
+      "width": 1630,
+      "height": 1624,
+      "files": [
+        "city-block.webp",
+        "city-block.thumb.webp"
+      ]
+    },
+    "wine-glass": {
+      "hash": "7caccb2faef650be",
+      "kind": "image",
+      "width": 1000,
+      "height": 1500,
+      "files": [
+        "wine-glass.webp",
+        "wine-glass.thumb.webp"
+      ]
+    },
+    "monkey-head": {
+      "hash": "973d0131fc6e73a5",
+      "kind": "image",
+      "width": 741,
+      "height": 961,
+      "files": [
+        "monkey-head.webp",
+        "monkey-head.thumb.webp"
+      ]
+    },
+    "low-poly-character": {
+      "hash": "f0bea8ce4ce96ec0",
+      "kind": "image",
+      "width": 1516,
+      "height": 1470,
+      "files": [
+        "low-poly-character.webp",
+        "low-poly-character.thumb.webp"
+      ]
+    },
+    "table": {
+      "hash": "8310587393656472",
+      "kind": "image",
+      "width": 2180,
+      "height": 1712,
+      "files": [
+        "table.webp",
+        "table.thumb.webp"
+      ]
+    },
+    "keychain": {
+      "hash": "2c1131d67b925041",
+      "kind": "image",
+      "width": 1432,
+      "height": 526,
+      "files": [
+        "keychain.webp",
+        "keychain.thumb.webp"
+      ]
+    }
+  },
+  "brand": {
+    "logo": {
+      "hash": "3dd76e0478187148",
+      "width": 640,
+      "height": 274,
+      "file": "logo.webp"
+    },
+    "mark": {
+      "hash": "837ba35ef268e193",
+      "width": 560,
+      "height": 694,
+      "file": "mark.webp"
+    },
+    "favicon": {
+      "hash": "b2e2107d51091761",
+      "width": 256,
+      "height": 256,
+      "file": "static/favicon.png"
+    }
+  }
+}

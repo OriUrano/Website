@@ -61,7 +61,7 @@ jobs:
 
       - name: sync site-owned directories (with delete — these prefixes are entirely ours)
         run: |
-          for dir in about projects blog contact; do
+          for dir in about work; do
             if [ -d "build/$dir" ]; then
               echo "→ syncing $dir/"
               aws s3 sync "build/$dir/" "s3://${S3_BUCKET}/$dir/" \
@@ -80,14 +80,34 @@ jobs:
               --cache-control 'public, max-age=0, must-revalidate' \
               --content-type 'text/html; charset=utf-8'
           fi
-          if [ -f build/favicon.svg ]; then
-            aws s3 cp build/favicon.svg "s3://${S3_BUCKET}/favicon.svg" \
+          if [ -f build/favicon.png ]; then
+            aws s3 cp build/favicon.png "s3://${S3_BUCKET}/favicon.png" \
               --cache-control 'public, max-age=86400' \
-              --content-type 'image/svg+xml'
+              --content-type 'image/png'
           fi
-          if [ -f build/avatar.png ]; then
-            aws s3 cp build/avatar.png "s3://${S3_BUCKET}/avatar.png" \
-              --cache-control 'public, max-age=86400'
+
+      # One-off clean-up for the portfolio rebuild. The old site published /projects/, /blog/
+      # and /contact/ plus two root files. This deletes exactly the keys that build wrote and
+      # nothing else. It is guarded by the old projects index (removed last, so a partial
+      # failure retries): it runs on the first deploy after the rebuild and does nothing
+      # from then on. Safe to delete this step once that deploy has gone out.
+      - name: remove pages retired by the portfolio rebuild (one-off)
+        run: |
+          if aws s3 ls "s3://${S3_BUCKET}/projects/index.html" >/dev/null 2>&1; then
+            for key in \
+              projects/website/index.html \
+              projects/placeholder-alpha/index.html \
+              projects/placeholder-beta/index.html \
+              blog/index.html \
+              blog/hello/index.html \
+              contact/index.html \
+              favicon.svg \
+              avatar.png \
+              projects/index.html; do
+              aws s3 rm "s3://${S3_BUCKET}/${key}"
+            done
+          else
+            echo "old site pages already gone, nothing to remove"
           fi
 
       - name: invalidate cloudfront
