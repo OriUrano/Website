@@ -68,6 +68,7 @@
   });
 
   // Clips in the grid only run while they are on screen and the viewer is closed.
+  // They run whatever the device's animation setting says: the motion is the work.
   $effect(() => {
     if (!wall) return;
     const videos = Array.from(wall.querySelectorAll('video'));
@@ -77,7 +78,6 @@
       videos.forEach((video) => video.pause());
       return;
     }
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
     const observer = new IntersectionObserver(
       (entries) => {
@@ -106,15 +106,6 @@
     lastOpen = null;
     requestAnimationFrame(() => tile?.focus());
   });
-
-  // With motion reduced the clips stay still until pointed at or focused.
-  function preview(event: Event, play: boolean) {
-    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    const video = (event.currentTarget as HTMLElement).querySelector('video');
-    if (!video) return;
-    if (play) video.play().catch(() => {});
-    else video.pause();
-  }
 </script>
 
 <div class="wall" bind:this={wall}>
@@ -143,10 +134,6 @@
               type="button"
               bind:this={tiles[i]}
               onclick={() => (open = i)}
-              onpointerenter={(e) => preview(e, true)}
-              onpointerleave={(e) => preview(e, false)}
-              onfocus={(e) => preview(e, true)}
-              onblur={(e) => preview(e, false)}
               aria-label="{work.title} — {work.tool}. Open larger view."
             >
               {#if work.kind === 'animation'}
@@ -163,7 +150,6 @@
                   tabindex="-1"
                   aria-hidden="true"
                 ></video>
-                <span class="motion" aria-hidden="true">▶ motion</span>
               {:else}
                 <img
                   src={work.thumb}
@@ -339,22 +325,6 @@
     transform: translateY(0);
   }
 
-  /* Only needed when clips are not already moving on their own. */
-  .motion {
-    display: none;
-    position: absolute;
-    top: 0.6rem;
-    left: 0.6rem;
-    padding: 0.25rem 0.5rem;
-    font-family: var(--font-mono);
-    font-size: 0.56rem;
-    letter-spacing: 0.2em;
-    text-transform: uppercase;
-    color: var(--color-ink);
-    background: var(--color-amber);
-    border-radius: 2px;
-  }
-
   /* Two columns from roughly a 1200px window down, phones included. */
   @container (max-width: 820px) {
     .grid {
@@ -388,9 +358,6 @@
     }
   }
   @media (prefers-reduced-motion: reduce) {
-    .motion {
-      display: block;
-    }
     .tile,
     .veil,
     .veil-title {

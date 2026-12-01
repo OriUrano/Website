@@ -4,6 +4,7 @@
  * device size, optionally after clicking or pressing keys. Dev tool only.
  *
  *   node scripts/shoot.mjs <out.png> <url> [--size 1440x900] [--mobile] [--full]
+ *        [--reduced-motion]   (as on a device with animations switched off)
  *        [--click "<css>"] [--hover "<css>"] [--key ArrowRight] [--wait 1500]
  *        [--scroll 800] [--eval "<js expression>"]   (prints the result)
  *
@@ -24,12 +25,14 @@ if (!out || !url) {
 let size = [1440, 900];
 let mobile = false;
 let full = false;
+let reducedMotion = false;
 const actions = [];
 for (let i = 0; i < rest.length; i++) {
   const flag = rest[i];
   if (flag === '--size') size = rest[++i].split('x').map(Number);
   else if (flag === '--mobile') mobile = true;
   else if (flag === '--full') full = true;
+  else if (flag === '--reduced-motion') reducedMotion = true;
   else if (['--click', '--key', '--hover', '--wait', '--eval', '--scroll'].includes(flag))
     actions.push([flag.slice(2), rest[++i]]);
   else throw new Error('unknown option ' + flag);
@@ -53,6 +56,10 @@ const child = spawn(
     '--hide-scrollbars',
     '--no-first-run',
     '--mute-audio',
+    // Keep the page in front for the whole run: an extension's welcome tab or
+    // the window-covered check would otherwise hide it and pause every clip.
+    '--disable-extensions',
+    '--disable-features=CalculateNativeWinOcclusion',
     '--autoplay-policy=no-user-gesture-required',
     '--remote-debugging-port=' + port,
     '--user-data-dir=' + mkdtempSync(join(tmpdir(), 'shoot-')),
@@ -118,6 +125,11 @@ try {
     mobile
   });
   if (mobile) await send('Emulation.setTouchEmulationEnabled', { enabled: true });
+  // Stands in for a device with its animation setting switched off.
+  if (reducedMotion)
+    await send('Emulation.setEmulatedMedia', {
+      features: [{ name: 'prefers-reduced-motion', value: 'reduce' }]
+    });
   await send('Page.navigate', { url });
   for (let i = 0; i < 80; i++) {
     if ((await evaluate('document.readyState')) === 'complete') break;

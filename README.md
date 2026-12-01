@@ -69,7 +69,7 @@ portfolio/                Raw exports. NOT committed (1.9 GB of uncompressed ren
 4. To feature it on the front page, add its `id` to the `selected` list in the same file.
 
 Stills become WebP; GIFs and video become small looping H.264 clips, which is why 1.9 GB of
-exports turns into about 13 MB. The front page order is the order of `selected`; a gallery's
+exports turns into about 16 MB. The front page order is the order of `selected`; a gallery's
 order is the order of `works`.
 
 Galleries are the `galleries` list in `works.json`: a name, plus a one-line `intro` that is

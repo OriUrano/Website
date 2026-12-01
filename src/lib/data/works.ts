@@ -17,7 +17,7 @@ function url(file: string): string {
 export type Gallery = {
   slug: string;
   label: string;
-  /** One or two sentences shown under the gallery title. */
+  /** One line, used only as the page description for search engines. */
   intro: string;
 };
 
