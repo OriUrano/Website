@@ -97,12 +97,4 @@
       opacity: 0;
     }
   }
-  @media (prefers-reduced-motion: reduce) {
-    .star {
-      animation: none;
-      opacity: var(--peak);
-      bottom: auto;
-      top: calc(var(--peak) * 100vh);
-    }
-  }
 </style>
