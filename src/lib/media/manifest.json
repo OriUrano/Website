@@ -274,6 +274,16 @@
         "cda-logo-sketches.thumb.webp"
       ]
     },
+    "album-cover": {
+      "hash": "b58441cdcefd29e7",
+      "kind": "image",
+      "width": 2200,
+      "height": 2200,
+      "files": [
+        "album-cover.webp",
+        "album-cover.thumb.webp"
+      ]
+    },
     "desert-background": {
       "hash": "b2a9fb1c486737ca",
       "kind": "image",

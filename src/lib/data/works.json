@@ -39,7 +39,7 @@
     {
       "slug": "identity",
       "label": "logos & identity",
-      "intro": "Two logos, from the first page of thumbnails to the final vector artwork."
+      "intro": "Two logos, from the first page of thumbnails to the final vector artwork, and an album cover."
     },
     {
       "slug": "3d",
@@ -399,6 +399,17 @@
       "title": "CDA Logo Sketches",
       "alt": "Twenty rough black line sketches of logo ideas for the letters CDA in a hand-drawn grid, including interlocking letters, an ampersand, a computer monitor and gnomes in pointed hats.",
       "caption": "Twenty thumbnails for the class logo, trying letter arrangements, an ampersand, a monitor and the gnome-hat idea that the final design grew from. Sketched in Photoshop.",
+      "tool": "Photoshop",
+      "year": 2026
+    },
+    {
+      "id": "album-cover",
+      "source": "Photoshop/DimaB_AlbumCover.png",
+      "gallery": "identity",
+      "term": "trimester-1",
+      "category": "graphic-design",
+      "title": "Still Up? Album Cover",
+      "alt": "A square album cover: a hazy purple streak like a night-sky nebula with small white four-pointed stars on black, the name Dmitrii Bobykin in white script at the top left and the title Still Up? in a white-framed box at the bottom right.",
       "tool": "Photoshop",
       "year": 2026
     },
